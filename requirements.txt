@@ -1,0 +1,10 @@
+# Core development environment for this AI/ML study notebook repo.
+# Jupyter for running notebooks + the standard scientific Python stack.
+jupyterlab==4.6.3
+notebook==7.6.2
+ipykernel==7.3.0
+numpy==2.5.2
+pandas==3.0.5
+matplotlib==3.11.1
+scikit-learn==1.9.0
+scipy==1.18.1
